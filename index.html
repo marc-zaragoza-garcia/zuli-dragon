@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zuli - El Dragón Hoja Arcoíris</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="imagenes/zuli_sin_fondo.png" alt="Zuli Logo" class="logo">
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="galeria.html">Galería</a>
+            </div>
+            <script>
+                // Mobile menu toggle
+                const mobileMenu = document.getElementById('mobile-menu');
+                const navLinks = document.getElementById('nav-links');
+                
+                mobileMenu.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    navLinks.classList.toggle('active');
+                    document.body.classList.toggle('menu-open');
+                });
+                
+                // Close menu when clicking on a link
+                document.querySelectorAll('.nav-links a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.remove('active');
+                        navLinks.classList.remove('active');
+                        document.body.classList.remove('menu-open');
+                    });
+                });
+            </script>
+        </div>
+    </nav>
+
+    <!-- Banner Hero -->
+    <section class="hero">
+        <img src="imagenes/banner.png" alt="Zuli el Dragón Hoja Arcoíris">
+    </section>
+
+    <!-- Sobre Zuli -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="imagenes/zuli_habitat.png" alt="Zuli en su hábitat natural">
+                </div>
+                <div class="about-text">
+                    <h2>Sobre Zuli</h2>
+                    <p><strong>Zuli</strong> es un <strong>dragón hoja arcoíris</strong>, una criatura fantástica nacida en las <strong>selvas húmedas</strong> de la misteriosa <strong>isla Lumora</strong>. Su cuerpo está cubierto de <strong>escamas iridiscentes</strong> que cambian de color con la luz y con su estado de ánimo: <strong>azul</strong> cuando está relajado, <strong>rojo intenso</strong> cuando se emociona y <strong>dorado</strong> cuando se siente feliz. Más que una mascota, Zuli es un <strong>ser mágico</strong> que combina la <strong>belleza de la naturaleza</strong> con la <strong>ternura</strong> de un amigo inseparable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cuidados -->
+    <section class="care">
+        <div class="container">
+            <h2 class="section-title">Cuidados</h2>
+            <div class="care-content">
+                <div class="care-image">
+                    <img src="imagenes/zuli.png" alt="Zuli">
+                </div>
+                <p><strong>Zuli</strong> necesita un <strong>terrario húmedo</strong> con <strong>plantas tropicales</strong>, donde pueda <strong>trepar</strong> y <strong>camuflarse</strong>. Su dieta se basa en <strong>frutas</strong>, <strong>pequeños insectos</strong> y <strong>néctar</strong>, que mantienen sus <strong>colores brillantes</strong>. Le encanta la <strong>música suave</strong>, que lo relaja y hace que muestre <strong>tonos verdes y azules</strong>. Con un poco de <strong>atención</strong> y <strong>cariño</strong>, Zuli siempre estará <strong>feliz</strong> y lleno de <strong>energía</strong>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curiosidades -->
+    <section class="curiosities">
+        <div class="container">
+            <h2 class="section-title">Curiosidades</h2>
+            <div class="curiosities-content">
+                <div class="curiosities-text">
+                    <p>De <strong>naturaleza curiosa</strong> y <strong>juguetona</strong>, <strong>Zuli</strong> disfruta <strong>explorando su entorno</strong>, <strong>coleccionando piedras brillantes</strong> y <strong>compartiendo tiempo</strong> con quienes cuidan de él. Aunque a primera vista pueda parecer <strong>exótico</strong>, es un compañero <strong>amistoso</strong> y <strong>sociable</strong> que adora escuchar <strong>música suave</strong> mientras descansa entre <strong>hojas tropicales</strong>.</p>
+                </div>
+                <div class="curiosities-list-container">
+                    <h3>Datos curiosos:</h3>
+                    <ul class="curiosities-list">
+                        <li>Cambia de color según su estado de ánimo</li>
+                        <li>Le encanta coleccionar objetos brillantes</li>
+                        <li>Se comunica mediante suaves sonidos musicales</li>
+                        <li>Puede camuflarse entre la vegetación</li>
+                        <li>Su energía positiva afecta a las plantas a su alrededor</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>© 2025 Zuli - El Dragón Hoja Arcoíris</p>
+                <div class="footer-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="galeria.html">Galería</a>
+                    <a href="#">Contacto</a>
+                </div>
+                <p>Diseñado con ❤️ para los amantes de las criaturas mágicas</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
